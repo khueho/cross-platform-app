@@ -1,0 +1,20 @@
+.ui-button {
+  background-color: #007AFF;
+  color: #FFFFFF;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.ui-button:hover:not(:disabled) {
+  background-color: #0056CC;
+}
+
+.ui-button:disabled {
+  background-color: #CCCCCC;
+  cursor: not-allowed;
+}
