@@ -8,14 +8,15 @@
     "build": "tsc",
     "dev": "tsc --watch",
     "type-check": "tsc --noEmit",
+    "lint": "eslint .",
     "clean": "rm -rf dist *.tsbuildinfo"
   },
   "dependencies": {
-    "react": "^18.3.1"
+    "react": "^19.1.0"
   },
   "devDependencies": {
     "typescript": "^5.7.2",
-    "@types/react": "^18.3.18",
-    "react-native": "^0.76.6"
+    "@types/react": "^19.0.0",
+    "react-native": "0.81.0"
   }
 }
